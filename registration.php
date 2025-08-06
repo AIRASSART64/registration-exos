@@ -70,7 +70,7 @@ if (empty($name)) {
 <body>
     <section>
         <!-- <?php 
-        // foreach ( $erros as $error) {
+        // foreach ( $errors as $error) {
 
         //     echo $error;
         // }

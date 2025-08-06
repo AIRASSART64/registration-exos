@@ -42,6 +42,9 @@ function dbConnexion(){
     }
 }
 
-// var_dump(dbConnexion());
+$pdo = dbConnexion();
+if ($pdo) {
+    echo "Connexion réussie ";
+}
 
 ?>
